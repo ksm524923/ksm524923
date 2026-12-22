@@ -9,7 +9,7 @@
 #### -  새로운 기술을 배우고 프로젝트에 적용하는 것을 즐깁니다.
 #### -  협업과 코드 리뷰를 통해 함께 성장하는 것을 지향합니다.
 
-## 🛠 Skills
+##  Skills
 
 ![HTML, CSS, JavaScript, Node.js, MySQL, Java, Python, C#, Unity, Figma, Git](https://skillicons.dev/icons?i=html,css,js,nodejs,mysql,java,py,cs,unity,figma,git&theme=dark&perline=11)
 
