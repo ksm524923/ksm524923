@@ -15,7 +15,7 @@
 공개 프로젝트를 GitHub 저장소 생성 연도별로 정리했습니다.
 
 ### 2027년
--예정
+- 예정
 ### 2026년
 
 - [space game](https://github.com/ksm524923/space-game)
