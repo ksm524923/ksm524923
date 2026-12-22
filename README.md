@@ -26,21 +26,3 @@
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 </p>
-
-## 연도별 프로젝트
-
-공개 프로젝트를 GitHub 저장소 생성 연도별로 정리했습니다.
-
-### 2026년
-
-- [space game](https://github.com/ksm524923/space-game)
-- [Jump game](https://github.com/ksm524923/Jump-game)
-- [seotda](https://github.com/ksm524923/seotda)
-- [java-tetris](https://github.com/ksm524923/java-tetris)
-- [EcoCheck](https://github.com/ksm524923/EcoCheck)
-- [CodingTest](https://github.com/ksm524923/CodingTest)
-- [JAVA-Project](https://github.com/ksm524923/JAVA-Project)
-- [Mirim-canteen](https://github.com/ksm524923/Mirim-canteen)
-- [JavaSummer](https://github.com/ksm524923/JavaSummer)
-- [java-rpg](https://github.com/ksm524923/java-rpg)
-- [Vive-coding](https://github.com/ksm524923/Vive-coding)
