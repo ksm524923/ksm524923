@@ -11,13 +11,6 @@
 
 ![HTML, CSS, JavaScript, Node.js, MySQL, Java, Python, C#, Unity, Figma, Git](https://skillicons.dev/icons?i=html,css,js,nodejs,mysql,java,py,cs,unity,figma,git&theme=dark&perline=11)
 
-## 📚 공부 중
-
-<p>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</p>
-
 ## 연도별 프로젝트
 
 공개 프로젝트를 GitHub 저장소 생성 연도별로 정리했습니다.
