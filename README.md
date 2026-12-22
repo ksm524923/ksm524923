@@ -33,16 +33,14 @@
 
 ### 2026년
 
-- [csharp-starfall](https://github.com/ksm524923/csharp-starfall)
-- [csharp-charge-leap](https://github.com/ksm524923/csharp-charge-leap)
-- [seotda-arena](https://github.com/ksm524923/seotda-arena)
+- [space game](https://github.com/ksm524923/space-game)
+- [Jump game](https://github.com/ksm524923/Jump-game)
+- [seotda](https://github.com/ksm524923/seotda)
 - [java-tetris](https://github.com/ksm524923/java-tetris)
 - [EcoCheck](https://github.com/ksm524923/EcoCheck)
-- [HWV](https://github.com/ksm524923/HWV)
 - [CodingTest](https://github.com/ksm524923/CodingTest)
 - [JAVA-Project](https://github.com/ksm524923/JAVA-Project)
 - [Mirim-canteen](https://github.com/ksm524923/Mirim-canteen)
 - [JavaSummer](https://github.com/ksm524923/JavaSummer)
 - [java-rpg](https://github.com/ksm524923/java-rpg)
 - [Vive-coding](https://github.com/ksm524923/Vive-coding)
-- [game-portfolio](https://github.com/ksm524923/game-portfolio)
